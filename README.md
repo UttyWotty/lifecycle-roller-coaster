@@ -110,7 +110,7 @@ with per-visitor limits, a daily budget, bot protection and a fail-closed limit 
 
 ## Status
 
-Version 0.17.0. What has shipped is in the [changelog](CHANGELOG.md), known gaps in
+Version 0.17.1. What has shipped is in the [changelog](CHANGELOG.md), known gaps in
 [docs/tech-debt.md](docs/tech-debt.md), and the thinking behind later ideas, such as a local-model option, in the
 [product blueprint](docs/lifecycle-roller-coaster-blueprint.md).
 

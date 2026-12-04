@@ -4,6 +4,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [0.17.1] - 2026-12-04
+
 ### Changed
 
 - Commits use the GitHub noreply address; `.claude/harness.json` requires it instead of the personal email.
