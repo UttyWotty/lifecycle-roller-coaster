@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [0.17.1] - 2026-12-04
+
+### Changed
+
+- Commits use the GitHub noreply address; `.claude/harness.json` requires it instead of the personal email.
+- Tech-debt file reconciled with the 19 commits since it was last updated (0.15.3 to 0.17.0): six new items (failing `npm audit` on lint tooling, look registration spread over a dozen files, two files near 500 lines, feedback cap counting rejected attempts, feedback trimmed before it is read, duplicated fold-out keys in browser tests) and both existing items re-checked.
+- README rewritten as a short explanatory overview; reference detail moved to docs/.
+
 ## [0.17.0] - 2026-11-12
 
 ### Added
