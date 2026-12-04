@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Changed
+
+- Tech-debt file reconciled with the 19 commits since it was last updated (0.15.3 to 0.17.0): six new items (failing `npm audit` on lint tooling, look registration spread over a dozen files, two files near 500 lines, feedback cap counting rejected attempts, feedback trimmed before it is read, duplicated fold-out keys in browser tests) and both existing items re-checked.
+
 ## [0.17.0] - 2026-11-12
 
 ### Added
