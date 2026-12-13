@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Security
+
+- `npm audit` is clean again: `cross-spawn` 7.1.2 (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f) and `minimatch` 11.0.13 through an override raised to `^11.0.10` (GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4, GHSA-hqmv-qgp3-jx75). Both were lint tooling only and never shipped to the browser or the server.
+
+### Changed
+
+- Dependency updates (Dependabot #140): `@anthropic-ai/sdk` 1.15.0, `botid` 1.5.14, `next` and `eslint-config-next` 16.4.6, `@playwright/test` 1.65.1, `@types/node` 26.6.12, `@types/react` 19.3.3, `eslint` 10.16.0 and `vitest` 5.1.2.
+
 ### Changed
 
 - `docs/architecture.md` lists every `src/lib` folder; `docs/tech-debt.md` notes the open Dependabot fixes for the audit item.
