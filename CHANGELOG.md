@@ -4,6 +4,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [0.17.2] - 2026-12-14
+
 ### Security
 
 - `npm audit` is clean again: `cross-spawn` 7.1.2 (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f) and `minimatch` 11.0.13 through an override raised to `^11.0.10` (GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4, GHSA-hqmv-qgp3-jx75). Both were lint tooling only and never shipped to the browser or the server.
