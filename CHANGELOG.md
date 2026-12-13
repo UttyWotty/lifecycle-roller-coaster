@@ -13,10 +13,7 @@ All notable changes to this project are documented in this file. The format foll
 ### Changed
 
 - Dependency updates (Dependabot #140): `@anthropic-ai/sdk` 1.15.0, `botid` 1.5.14, `next` and `eslint-config-next` 16.4.6, `@playwright/test` 1.65.1, `@types/node` 26.6.12, `@types/react` 19.3.3, `eslint` 10.16.0 and `vitest` 5.1.2.
-
-### Changed
-
-- `docs/architecture.md` lists every `src/lib` folder; `docs/tech-debt.md` notes the open Dependabot fixes for the audit item.
+- `docs/architecture.md` lists every `src/lib` folder; `docs/tech-debt.md` drops the `npm audit` item now that it is fixed.
 
 ## [0.17.1] - 2026-12-04
 
