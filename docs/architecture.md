@@ -32,6 +32,17 @@ The AI layer and the rendering engine are independent. The AI produces structure
 | `src/lib/share/` | Pure share-link encoding and social share URLs |
 | `src/lib/together/` | Pure Ride together: lining two to four rides up in time, and the group link |
 | `src/lib/saved/` | Pure shape of the rides saved on the device (one ride, and the shelf of up to 12) |
+| `src/lib/scene/` | Palettes, scenery and `composeRide`, which builds a style with its title and scenery |
+| `src/lib/stats/` | Life Statistics, worked out from the events with no AI |
+| `src/lib/guess/` | Guess my ride: the game rules and scoring |
+| `src/lib/music/` | One original tune per scenery kind, as step patterns |
+| `src/lib/video/` | The pure plan for a ride video |
+| `src/lib/samples/` | Built-in sample lives that never call an AI provider |
+| `src/lib/i18n/` | English and Turkish messages |
+| `src/lib/feedback/` | The feedback page's rules and store |
+| `src/lib/limits/`, `src/lib/upstash/` | Per-visitor limits, the daily budget and their Upstash Redis store |
+| `src/lib/security/` | The content security policy and other response headers |
+| `src/lib/analytics/` | The anonymous page-view URL |
 | `e2e/` | Browser tests for the full user journey |
 | `docs/` | The product blueprint and these guides |
 
