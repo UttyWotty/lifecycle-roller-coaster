@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Changed
+
+- `docs/architecture.md` lists every `src/lib` folder; `docs/tech-debt.md` notes the open Dependabot fixes for the audit item.
+
 ## [0.17.1] - 2026-12-04
 
 ### Changed
